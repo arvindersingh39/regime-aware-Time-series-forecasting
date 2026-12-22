@@ -28,7 +28,7 @@ dev = ["pytest>=8"]
 tsanalysis = "tsanalysis.cli:main"
 
 [project.urls]
-Repository = "https://github.com/arvindersingh39/regime-aware-rnn"
+Repository = "https://github.com/arvindersingh39/regime-aware-Time-series-forecasting"
 
 [tool.setuptools.packages.find]
 where = ["src"]

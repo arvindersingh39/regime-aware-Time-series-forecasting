@@ -1,6 +1,6 @@
 # Regime-aware RNN for Time-series Forecasting
 
-[![CI](https://github.com/arvindersingh39/regime-aware-rnn/actions/workflows/ci.yml/badge.svg)](https://github.com/arvindersingh39/regime-aware-rnn/actions/workflows/ci.yml)
+[![CI](https://github.com/arvindersingh39/regime-aware-Time-series-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/arvindersingh39/regime-aware-Time-series-forecasting/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![R](https://img.shields.io/badge/R-fGarch-276DC3)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -175,7 +175,7 @@ Example reports, generated from public-domain and simulated data in [examples/](
 ## Repository structure
 
 ```
-regime-aware-rnn/
+regime-aware-Time-series-forecasting/
 ├── src/
 │   ├── regrnn/                 # research package: KNS filter and estimation, synthetic sets, regime-aware RNN,
 │   │                           #   training (TBPTT), baselines, evaluation (QLIKE, Diebold–Mariano), study runner
@@ -200,8 +200,8 @@ regime-aware-rnn/
 ## Getting started
 
 ```bash
-git clone https://github.com/arvindersingh39/regime-aware-rnn.git
-cd regime-aware-rnn
+git clone https://github.com/arvindersingh39/regime-aware-Time-series-forecasting.git
+cd regime-aware-Time-series-forecasting
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[rnn,dev]"        # drop ",rnn" to install tsanalysis without PyTorch
 pytest

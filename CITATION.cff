@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Singh
     given-names: Arvinder
-repository-code: "https://github.com/arvindersingh39/regime-aware-rnn"
+repository-code: "https://github.com/arvindersingh39/regime-aware-Time-series-forecasting"
 license: MIT
 version: 0.1.0
 date-released: 2026-12-01
